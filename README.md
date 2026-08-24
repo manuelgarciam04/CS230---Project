@@ -1,5 +1,3 @@
-# CS230---Project
-
 The Gaming Room – Portfolio Reflection 
 Client and Software Requirements
 
